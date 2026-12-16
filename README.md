@@ -1,8 +1,8 @@
 # CBBD Open Data - Anais e Trabalhos Científicos (1954–2026)
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.pending"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.pending.svg" alt="Zenodo DOI"></a>
-  <a href="#-síntese-do-acervo--governança"><img src="https://img.shields.io/badge/Confiabilidade-Cr%C3%ADtico%20%7C%20Acervo%20Fragmentado-red" alt="Confiabilidade"></a>
+  <img src="https://img.shields.io/badge/Zenodo-Em%20prepara%C3%A7%C3%A3o-lightgrey.svg" alt="Zenodo em preparação">
+  <a href="#-síntese-do-acervo--governança"><img src="https://img.shields.io/badge/Confiabilidade-39/100%20%E2%80%A2%20Acervo%20Fragmentado-red" alt="Confiabilidade"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey.svg" alt="CC BY-NC-SA 4.0"></a>
   <a href="#-como-usar-os-dados"><img src="https://img.shields.io/badge/Formatos-SQLite_%7C_CSV_%7C_JSON-blue.svg" alt="Formatos"></a>
 </p>
@@ -14,8 +14,8 @@ Base de dados aberta contendo todos os 3.385 trabalhos científicos publicados n
 ## 📊 Síntese do Acervo & Governança
 
 > [!WARNING]
-> **Status de Confiabilidade:** 🔴 **Crítico | Acervo Fragmentado (Grandes Lacunas Digitais)**  
-> 📌 **Diagnóstico Metodológico:** O CBBD possui 31 edições históricas (1954–2026), porém apenas 16 edições possuem anais ou coleções digitais ativas (1º ao 4º, 6º ao 11º no repositório Omeka; 25º na coleção Omeka; 26º e 27º em suplementos da RBBD; e 28º a 31º no portal OJS de eventos), totalizando **3.385 artigos catalogados**. As edições do 12º ao 24º CBBD (1983–2011) e o 5º CBBD (1967) não possuem anais digitais centralizados pela FEBAB (circulação apenas em anais impressos e CD-ROMs físicos fora de linha sob custódia de bibliotecas depositárias).
+> **Índice de Confiabilidade:** 🔴 **39/100 — Acervo Fragmentado / Crítico**  
+> 📌 **Diagnóstico Metodológico:** O CBBD possui 31 edições históricas (1954–2026), porém 17 edições possuem anais ou coleções digitais ativas (1º ao 4º, 6º ao 11º no repositório Omeka; 25º na coleção Omeka; 26º e 27º em suplementos da RBBD; e 28º a 31º no portal OJS de eventos), totalizando **3.385 artigos catalogados**. As 14 edições do 12º ao 24º CBBD (1983–2011) e o 5º CBBD (1967) não possuem anais digitais centralizados pela FEBAB (circulação apenas em anais impressos e CD-ROMs físicos fora de linha sob custódia de bibliotecas depositárias).
 
 | Métrica / Atributo | Detalhes do Acervo |
 | :--- | :--- |
@@ -26,6 +26,26 @@ Base de dados aberta contendo todos os 3.385 trabalhos científicos publicados n
 | **Integridade Criptográfica** | Hash SHA-256 por arquivo e rastreabilidade estrita (`provenance.json`) |
 | **Formatos Disponíveis** | JSON, SQLite3 (`.sqlite`), CSV (UTF-8 BOM), BibTeX (`.bib`), RIS (`.ris`) |
 | **Licença dos Dados** | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Uso acadêmico; vedada ingestão por IA comercial) |
+
+---
+
+## 📅 Cobertura Temporal e Lacunas do Acervo
+
+- **Edições / Anos catalogados:** `17` de `31` (`54.8%`)  
+- **Período histórico:** `1954–2026`  
+- **Lacunas identificadas:** 14 edição(ões) ausente(s) na fonte primária (1967–2011)
+
+> **Legenda:** `🟢 Presente no banco` · `🔴 Lacuna histórica (ausente na fonte)` · `⚪ Ano sem edição oficial`
+
+```text
+1954–1967           | 🟢 01º(1954): 14  🟢 02º(1959): 21  🟢 03º(1961): 31  🟢 04º(1963): 51  🔴 05º(1967): Lacuna
+1971–1982           | 🟢 06º(1971): 41  🟢 07º(1973): 79  🟢 08º(1975): 28  🟢 09º(1977): 91  🟢 10º(1979): 109  🟢 11º(1982): 44
+1983–1997 (Lacuna)  | 🔴 12º(1983): Lacuna  🔴 13º(1985): Lacuna  🔴 14º(1987): Lacuna  🔴 15º(1989): Lacuna  🔴 16º(1991): Lacuna  🔴 17º(1994): Lacuna  🔴 18º(1997): Lacuna
+2000–2011 (Lacuna)  | 🔴 19º(2000): Lacuna  🔴 20º(2002): Lacuna  🔴 21º(2005): Lacuna  🔴 22º(2007): Lacuna  🔴 23º(2009): Lacuna  🔴 24º(2011): Lacuna
+2013–2026           | 🟢 25º(2013): 435  🟢 26º(2015): 417  🟢 27º(2017): 359  🟢 28º(2019): 785  🟢 29º(2022): 183  🟢 30º(2024): 369  🟢 31º(2026): 328
+```
+
+> ⚠️ **Buraco Histórico no Meio (1983–2011):** As edições **05º (1967)** e **12º ao 24º CBBD (1983–2011)** ainda não foram digitalizadas pela FEBAB e circulam apenas em anais impressos ou CD-ROMs físicos.
 
 ---
 
@@ -71,7 +91,7 @@ Base de dados aberta contendo todos os 3.385 trabalhos científicos publicados n
 
 O acervo bruto, o banco relacional completo e os arquivos individuais estão arquivados permanentemente no **CERN / Zenodo** sob DOI imutável:
 
-- 🔗 **DOI Permanente:** [https://doi.org/10.5281/zenodo.pending](https://doi.org/10.5281/zenodo.pending)
+- 🔗 **Status no Zenodo:** Depósito em preparação *(publicação via Zenodo ocorre quando disponível, sem bloquear atualizações da base)*.
 - 📦 **Conteúdo do .zip:** Banco SQLite3 (`cbbd_articles.sqlite`), planilhas CSV consolidadas (`cbbd_articles.csv`), metadados estruturados JSON, referências BibTeX/RIS e coleção completa de PDFs.
 
 ```bash

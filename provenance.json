@@ -4,12 +4,12 @@
   "scraped_at": "2026-11-03T10:23:31.335509+00:00",
   "extractor_name": "cbbd_scientific_harvester_v1",
   "extractor_version": "1.0.0",
-  "raw_data_sha256": "b9afa2a6dda1465d2de7a6c42556aaa96c653c51f07b1ff000135219ea06e988",
-  "health_level": "HIGH_FIDELITY",
+  "raw_data_sha256": "50a99b6283c059a44bb3e76a69e9cb1d222fc1b2e55800fe755c56b3b92b27d9",
+  "health_level": "RED",
   "total_records": 3385,
   "missing_doi_count": 3385,
   "missing_abstract_count": 114,
-  "notes": "Acervo de trabalhos científicos individuais apresentados nas edições com anais digitais do Congresso Brasileiro de Biblioteconomia, Documentação e Ciência da Informação (CBBD, 1954–2026), promovido pela FEBAB. Classificação Vermelha (Crítico / Acervo Fragmentado) mantida em conformidade com as diretrizes da BRAN Org em razão do gap de 15 edições históricas (V CBBD e XII ao XXIV CBBD, período 1983–2011) sem anais digitais nos servidores da FEBAB (circulação apenas em impressos e CD-ROMs físicos fora de linha sob custódia de bibliotecas depositárias).",
+  "notes": "Acervo de trabalhos científicos individuais apresentados nas 17 edições com anais digitais do Congresso Brasileiro de Biblioteconomia, Documentação e Ciência da Informação (CBBD, 1954–2026), promovido pela FEBAB (3.385 artigos). Classificação Vermelha (Acervo Fragmentado / Crítico) aplicada pelo Índice de Confiabilidade BRAN em razão da lacuna de 14 edições históricas (5º CBBD de 1967 e 12º ao 24º CBBD de 1983–2011) sem anais digitais nos servidores da FEBAB (circulação apenas em impressos e CD-ROMs físicos fora de linha sob custódia de bibliotecas depositárias).",
   "doi_resolution_rate": 1.0,
   "global_identification_rate": 1.0,
   "identifiers_breakdown": {
@@ -23,50 +23,8 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-11-04T01:31:18.499137+00:00",
+  "last_audit_at": "2026-12-16T12:05:07.112019+00:00",
   "audit_history": [
-    {
-      "timestamp": "2026-11-03T10:25:54.107200+00:00",
-      "auditor": "crona-bot[bot]",
-      "total_records": 31,
-      "total_checked": 0,
-      "valid_count": 0,
-      "broken_count": 0,
-      "resolution_rate": 1.0,
-      "global_identification_rate": 1.0,
-      "identifiers_breakdown": {
-        "DOI_RESOLVED": 0,
-        "DOI_UNRESOLVED": 0,
-        "OJS_INTERNAL_ID": 0,
-        "CANONICAL_SLUG": 31,
-        "HANDLE_SYSTEM": 0,
-        "UUID_IDENTIFIER": 0,
-        "CONTENT_HASH": 0,
-        "PERMALINK_URI": 0,
-        "ORPHAN_UNIDENTIFIED": 0
-      }
-    },
-    {
-      "timestamp": "2026-11-03T10:52:44.150715+00:00",
-      "auditor": "crona-bot[bot]",
-      "total_records": 31,
-      "total_checked": 0,
-      "valid_count": 0,
-      "broken_count": 0,
-      "resolution_rate": 1.0,
-      "global_identification_rate": 1.0,
-      "identifiers_breakdown": {
-        "DOI_RESOLVED": 0,
-        "DOI_UNRESOLVED": 0,
-        "OJS_INTERNAL_ID": 0,
-        "CANONICAL_SLUG": 31,
-        "HANDLE_SYSTEM": 0,
-        "UUID_IDENTIFIER": 0,
-        "CONTENT_HASH": 0,
-        "PERMALINK_URI": 0,
-        "ORPHAN_UNIDENTIFIED": 0
-      }
-    },
     {
       "timestamp": "2026-11-03T11:09:50.475607+00:00",
       "auditor": "crona-bot[bot]",
@@ -152,7 +110,7 @@
       }
     },
     {
-      "timestamp": "2026-11-04T01:31:18.499137+00:00",
+      "timestamp": "2026-12-16T12:05:07.112019+00:00",
       "auditor": "crona-bot[bot]",
       "total_records": 3385,
       "total_checked": 0,
@@ -173,10 +131,139 @@
       }
     }
   ],
-  "last_audited_at": "2026-11-09T13:26:40.343569+00:00",
+  "last_audited_at": "2026-12-16T12:05:07.112019+00:00",
   "checksums": {
-    "cbbd_articles.json": "b9afa2a6dda1465d2de7a6c42556aaa96c653c51f07b1ff000135219ea06e988",
+    "cbbd_articles.json": "50a99b6283c059a44bb3e76a69e9cb1d222fc1b2e55800fe755c56b3b92b27d9",
     "cbbd_articles.csv": "f77fc06f200393d6645a942f37d07fd66d05912876c53930102ba58f930cc12e",
     "cbbd_articles.sqlite": "b80642f63ec0aee48ba40cfb4723d1cc0202857423df732ffc8c045d20328b37"
-  }
+  },
+  "zenodo_doi": null,
+  "curation_stage": "AUDITED",
+  "temporal_coverage": {
+    "span": "1954–2026",
+    "cadence": "irregular",
+    "expected_editions_total": 31,
+    "cataloged_editions_total": 17,
+    "coverage_ratio": 0.5484,
+    "cataloged_years": [
+      1954,
+      1959,
+      1961,
+      1963,
+      1971,
+      1973,
+      1974,
+      1975,
+      1977,
+      1979,
+      1982,
+      2013,
+      2015,
+      2016,
+      2017,
+      2019,
+      2022,
+      2024,
+      2025,
+      2026
+    ],
+    "no_event_years": [],
+    "missing_editions": [
+      {
+        "edition": "05º CBBD",
+        "year": 1967,
+        "reason": "Acervo impresso físico não digitalizado (São Paulo - SP)"
+      },
+      {
+        "edition": "12º CBBD",
+        "year": 1983,
+        "reason": "Acervo impresso físico não digitalizado (Balneário Camboriú - SC)"
+      },
+      {
+        "edition": "13º CBBD",
+        "year": 1985,
+        "reason": "Acervo impresso físico não digitalizado (Vitória - ES)"
+      },
+      {
+        "edition": "14º CBBD",
+        "year": 1987,
+        "reason": "Acervo impresso físico não digitalizado (Recife - PE)"
+      },
+      {
+        "edition": "15º CBBD",
+        "year": 1989,
+        "reason": "Acervo impresso físico não digitalizado (Rio de Janeiro - RJ)"
+      },
+      {
+        "edition": "16º CBBD",
+        "year": 1991,
+        "reason": "Acervo impresso físico não digitalizado (Salvador - BA)"
+      },
+      {
+        "edition": "17º CBBD",
+        "year": 1994,
+        "reason": "Acervo impresso físico não digitalizado (Belo Horizonte - MG)"
+      },
+      {
+        "edition": "18º CBBD",
+        "year": 1997,
+        "reason": "Acervo impresso físico não digitalizado (São Luís - MA)"
+      },
+      {
+        "edition": "19º CBBD",
+        "year": 2000,
+        "reason": "CD-ROM / mídia física fora de linha (Porto Alegre - RS)"
+      },
+      {
+        "edition": "20º CBBD",
+        "year": 2002,
+        "reason": "CD-ROM / mídia física fora de linha (Fortaleza - CE)"
+      },
+      {
+        "edition": "21º CBBD",
+        "year": 2005,
+        "reason": "CD-ROM / mídia física fora de linha (Curitiba - PR)"
+      },
+      {
+        "edition": "22º CBBD",
+        "year": 2007,
+        "reason": "CD-ROM / mídia física fora de linha (Brasília - DF)"
+      },
+      {
+        "edition": "23º CBBD",
+        "year": 2009,
+        "reason": "Hotsite descontinuado / sem anais na FEBAB (Bonito - MS)"
+      },
+      {
+        "edition": "24º CBBD",
+        "year": 2011,
+        "reason": "Hotsite descontinuado / sem anais na FEBAB (Maceió - AL)"
+      }
+    ]
+  },
+  "trust_score": {
+    "score": 39,
+    "raw_score": 81.2,
+    "zone": "RED",
+    "label": "Acervo Fragmentado / Crítico",
+    "breakdown": {
+      "schema_compliance": 25.0,
+      "historical_coverage": 16.5,
+      "traceability": 20.0,
+      "metadata_completeness": 14.7,
+      "preservation": 5.0
+    },
+    "caps_applied": [
+      "Cobertura histórica crítica (54.8% < 60%, teto 39)"
+    ],
+    "calculated_at": "2026-12-16T12:05:07.142090+00:00"
+  },
+  "score_history": [
+    {
+      "timestamp": "2026-12-16T12:05:07.112019+00:00",
+      "score": 39,
+      "zone": "RED",
+      "total_records": 3385
+    }
+  ]
 }
