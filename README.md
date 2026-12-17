@@ -1,7 +1,7 @@
 # CBBD Open Database
 
 <p align="left">
-  <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Maturidade-68/100%20%E2%80%A2%20Acervo%20Fragmentado-orange" alt="Maturidade"></a> <img src="https://img.shields.io/badge/Registros-3385-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
+  <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Status-Parcial-yellow" alt="Status"></a> <img src="https://img.shields.io/badge/Registros-3385-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
 </p>
 
 Base de dados dos 3.385 trabalhos publicados nas 17 edições com anais digitais do Congresso Brasileiro de Biblioteconomia, Documentação e Ciência da Informação (CBBD, 1954–2026), promovido pela FEBAB.
@@ -15,7 +15,8 @@ Base de dados dos 3.385 trabalhos publicados nas 17 edições com anais digitais
 | **Fonte primária** | Repositório Omeka FEBAB, suplementos RBBD e Portal OJS de eventos FEBAB |
 | **Cobertura** | `1954–2026` — `17/31` edições/anos |
 | **Registros** | `3385` artigos (`100.0%` com PDF/arquivo, `96.6%` com resumo) |
-| **Maturidade** | 🟠 **`68/100` — Acervo Fragmentado** |
+| **Status** | 🟡 **Parcial** (`CI: OK`, 0 duplicados, SHA-256 verificado) |
+| **Completude** | Autores `100.0%` · Resumos `96.6%` · Keywords `95.8%` · PDF `100.0%` |
 | **Paridade de formatos** | 100% sincronizado (JSON, CSV e SQLite + FTS5) |
 | **Preservação** | Hash SHA-256 em [`provenance.json`](provenance.json) · Zenodo: Pendente (quando disponível) |
 
