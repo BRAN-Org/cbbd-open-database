@@ -5,7 +5,7 @@
   "extractor_name": "cbbd_scientific_harvester_v1",
   "extractor_version": "1.0.0",
   "raw_data_sha256": "b9afa2a6dda1465d2de7a6c42556aaa96c653c51f07b1ff000135219ea06e988",
-  "health_level": "ORANGE",
+  "health_level": "YELLOW",
   "total_records": 3385,
   "missing_doi_count": 3385,
   "missing_abstract_count": 114,
@@ -23,7 +23,7 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T12:32:16.752531+00:00",
+  "last_audit_at": "2026-12-17T07:52:21.192604+00:00",
   "audit_history": [
     {
       "timestamp": "2026-11-03T11:09:50.475607+00:00",
@@ -110,7 +110,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T12:32:16.752531+00:00",
+      "timestamp": "2026-12-17T07:52:21.192604+00:00",
       "auditor": "crona-bot[bot]",
       "total_records": 3385,
       "total_checked": 0,
@@ -131,7 +131,7 @@
       }
     }
   ],
-  "last_audited_at": "2026-12-16T12:32:16.752531+00:00",
+  "last_audited_at": "2026-12-17T07:52:21.192604+00:00",
   "checksums": {
     "cbbd_articles.json": "b9afa2a6dda1465d2de7a6c42556aaa96c653c51f07b1ff000135219ea06e988",
     "cbbd_articles.csv": "f77fc06f200393d6645a942f37d07fd66d05912876c53930102ba58f930cc12e",
@@ -241,45 +241,23 @@
       }
     ]
   },
-  "score_history": [
-    {
-      "timestamp": "2026-12-16T12:05:07.112019+00:00",
-      "score": 39,
-      "zone": "RED",
-      "total_records": 3385
-    },
-    {
-      "timestamp": "2026-12-16T12:29:13.729167+00:00",
-      "score": 68,
-      "zone": "ORANGE",
-      "total_records": 3385
-    }
-  ],
   "quality_diagnostics": {
     "duplicate_ids_count": 0,
     "empty_authors_count": 0,
     "bad_encoding_count": 0,
     "format_parity_ok": true,
     "fts5_ok": true,
+    "authors_coverage_rate": 1.0,
+    "abstract_coverage_rate": 0.9663,
+    "keywords_coverage_rate": 0.9581,
     "pdf_coverage_rate": 0.9997,
-    "url_or_pdf_coverage_rate": 1.0,
-    "abstract_coverage_rate": 0.9663
+    "url_or_pdf_coverage_rate": 1.0
   },
-  "maturity_score": {
-    "score": 68,
-    "raw_score": 86.5,
-    "zone": "ORANGE",
-    "label": "Acervo Fragmentado",
-    "breakdown": {
-      "schema_and_uniqueness": 25.0,
-      "format_parity_and_hashes": 10.0,
-      "traceability_and_access": 20.0,
-      "bibliographic_completeness": 15.0,
-      "historical_coverage": 16.5
-    },
-    "caps_applied": [
-      "Cobertura histórica fragmentada (54.8% < 60%, teto 68)"
-    ],
-    "calculated_at": "2026-12-16T12:32:16.818514+00:00"
+  "dataset_status": {
+    "status": "PARCIAL",
+    "label": "Parcial",
+    "zone": "YELLOW",
+    "integrity_ok": true,
+    "calculated_at": "2026-12-17T07:52:21.227913+00:00"
   }
 }
